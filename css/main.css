@@ -49,6 +49,9 @@ main h1, main h2 {
   font-style: italic;
   margin-bottom: 4rem;
 }
+main h3 {
+  font-size: larger;
+}
 main .carousel-item img {
   height: 20rem;
   padding-bottom: 4rem;
